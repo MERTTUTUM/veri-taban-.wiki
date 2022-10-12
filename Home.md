@@ -1,4 +1,9 @@
-# VERİ TABANI NEDİR? 
+# VERİ NEDİR?
+
+İşlenmemiş gerçek enformasyon parçacığı. Bir Konu ile ilgili gerçeklerdir. Örneğin Resim, Dosya, Ses, Harfler, Semboller vb. Ayrıca veriler tek başına bir anlam taşımazken bir araya getirilip işlenerek anlamlı bilgiler oluşturur. Kişinin kayıt etmeye değer bulduğu her şey veridir.
+
+
+## VERİ TABANI NEDİR? 
 
 Veri tabanı verilerin muntazam ve organize bir şekilde tutulmasını, yönetilmesini ve güncellenmesini sağlar. Ulaştığımız her veri veri tabanlarında tutulur. Günümüzde her bilginin sanal ortama aktarılması verilerin saklanması gereksinimini ortaya koymuştur. Veri tabanı, verilerimizi bir dizi tabloda ve içerisinde bulunan satır ,sütun ekseninde modeller . Bu şekilde veriler daha erişilebilir, yönetilebilir, değiştirilebilir ve güncellenebilir hale gelmiştir. 
 
